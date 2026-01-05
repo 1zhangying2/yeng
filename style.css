@@ -1,0 +1,12 @@
+.img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+
+}
+.bg-body{
+    background-color: black;
+}
+.text-center{
+    text-align: center;
+}

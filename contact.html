@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"></head>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #222020;
+            padding: 100px;
+        }
+
+        .contact-container {
+            background-color: #4ECDC4;
+            padding: 10px;
+            border-radius: 8px;
+            max-width: 1000px;
+            margin: 0 auto;
+            
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .contact-card {
+            background-color: #E8E8E8;
+            padding: 30px 20px;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .icon {
+            width: 50px;
+            height: 50px;
+            margin: 0 auto 15px;
+            background-color: #4ECDC4;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .icon svg {
+            width: 25px;
+            height: 25px;
+            fill: white;
+        }
+
+        .contact-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .contact-info {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .contact-info a {
+            color: #4ECDC4;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+       @media (min-width: 1200px) {
+            body {
+                padding: 120px;
+            }
+            
+            .contact-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 30px;
+            }
+            
+            .contact-card {
+                padding: 40px 30px;
+            }
+        }
+
+        /* Medium screens (tablets) */
+        @media (max-width: 1024px) {
+            body {
+                padding: 60px;
+            }
+            
+            .contact-container {
+                padding: 15px;
+            }
+            
+            .contact-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+            
+            .contact-card {
+                padding: 25px 15px;
+            }
+            
+            .contact-info iframe {
+                width: 180px;
+                height: 130px;
+            }
+        }
+
+        /* Small tablets */
+        @media (max-width: 768px) {
+            body {
+                padding: 40px;
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            
+            .contact-container {
+                padding: 20px;
+            }
+            
+            .contact-card {
+                padding: 25px 20px;
+            }
+            
+            .contact-title {
+                font-size: 15px;
+            }
+            
+            .contact-info {
+                font-size: 13px;
+            }
+            
+            .contact-info iframe {
+                width: 100%;
+                max-width: 300px;
+                height: 200px;
+            }
+        }
+
+        /* Mobile phones */
+        @media (max-width: 480px) {
+            body {
+                padding: 20px;
+            }
+            
+            .contact-container {
+                padding: 15px;
+                margin: 10px;
+            }
+            
+            .contact-card {
+                padding: 20px 15px;
+            }
+            
+            .icon {
+                width: 40px;
+                height: 40px;
+            }
+            
+            .icon svg {
+                width: 20px;
+                height: 20px;
+            }
+            
+            .contact-title {
+                font-size: 14px;
+                margin-bottom: 8px;
+            }
+            
+            .contact-info {
+                font-size: 12px;
+            }
+            
+            .contact-info iframe {
+                width: 100%;
+                height: 180px;
+            }
+        }
+
+        /* Very small screens */
+        @media (max-width: 320px) {
+            body {
+                padding: 15px;
+            }
+            
+            .contact-container {
+                padding: 10px;
+                margin: 5px;
+            }
+            
+            .contact-card {
+                padding: 15px 10px;
+            }
+            
+            .contact-title {
+                font-size: 13px;
+            }
+            
+            .contact-info {
+                font-size: 11px;
+            }
+            
+            .contact-info iframe {
+                height: 150px;
+            }
+        }
+    </style>
+    <body class="bg-body">
+        <header>
+            <a href="#" class="logo">Curriculum Vitae</a>
+            <nav>
+                <a href="index.html" class="ative">Home</a>
+                <a href="skill.html">Skills </a>
+
+                <a href="experience.html">Experience</a>
+                <a href="#">Contact</a>
+            </nav>
+        </header>
+        <div class="contact-container">
+            <div class="contact-grid">
+                <!-- Office Location -->
+                <div class="contact-card">
+                    <div class="icon">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                        </svg>
+                    </div>
+                    <div class="contact-title"
+                        style="font-family: phetsarath  ot">ທີ່ຢູ່ປະຈຸບັນ</div>
+                    <div class="contact-info">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12351.354666595485!2d102.48688288926999!3d18.45007626987184!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3125b44458171d31%3A0xc679aa180797dbc!2sBCT%20College%20for%20I.T.%20Education!5e1!3m2!1slo!2sla!4v1749380092836!5m2!1slo!2sla"
+                            width="350" height="150" style="border:0;"
+                            allowfullscreen loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">地址</iframe>
+
+                    </div>
+                </div>
+
+                <!-- Phone Number -->
+                <div class="contact-card">
+                    <div class="icon">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                        </svg>
+                    </div>
+                    <div class="contact-title">电话号码</div>
+                    <div class="contact-info">
+                        <a href="https://wa.link/g5g8th">[号码]
+                            +8562092791890</a><br>
+
+                    </div>
+                </div>
+
+                <!-- Fax -->
+
+                <!-- Email -->
+
+            </div>
+        </div>
+        <footer style="text-align: center;  margin-top: 50px; padding:10%;">
+            <p>© 2023 Your Company. All rights reserved.</p>
+        </footer>
+    </body>
+</html>

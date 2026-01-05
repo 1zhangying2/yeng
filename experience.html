@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Georgia", "Times New Roman", serif;
+      background-color: #252020;
+      color: #333;
+      line-height: 1.6;
+      padding: 90px 30px;
+    }
+
+    .container {
+      max-width: 1900px;
+      margin: 0 auto;
+      background: white;
+      padding: 60px 40px;
+      border-radius: 8px;
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    .issue-number {
+      text-align: center;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #888;
+      margin-bottom: 40px;
+      font-weight: 300;
+    }
+
+    .hero-image {
+      width: 100%;
+      height: 900px;
+      border-radius: 12px;
+      object-fit: cover;
+      margin-bottom: 40px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    }
+
+    .title {
+      font-size: 32px;
+      font-weight: 400;
+      text-align: center;
+      margin-bottom: 16px;
+      color: #2c2c2c;
+      letter-spacing: -0.5px;
+    }
+
+    .author {
+      text-align: center;
+      font-size: 14px;
+      color: #666;
+      font-style: italic;
+      margin-bottom: 40px;
+    }
+
+    .content {
+      font-size: 16px;
+      line-height: 1.8;
+      color: #444;
+      margin-top: 30px;
+    }
+
+    .content p {
+      margin-bottom: 20px;
+    }
+
+    /* Hover effects */
+    .container:hover {
+      box-shadow: 0 4px 40px rgba(0, 0, 0, 0.08);
+      transition: box-shadow 0.3s ease;
+    }
+
+    .hero-image:hover {
+      transform: scale(1.02);
+      transition: transform 0.3s ease;
+    }
+
+    /* Responsive design */
+    @media (max-width: 768px) {
+      .container {
+        padding: 40px 20px;
+        margin: 20px;
+      }
+
+      .title {
+        font-size: 28px;
+      }
+
+      .hero-image {
+        height: 250px;
+        
+      }
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .resume-container {
+      max-width: 2000px;
+      margin: 20px auto;
+      background: white;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      display: flex;
+      min-height: 100vh;
+    }
+
+    /* Left sidebar */
+    .sidebar {
+      background: linear-gradient(135deg, #2c5282, #1a365d);
+      color: white;
+      width: 300px;
+      padding: 30px 25px;
+    }
+
+    .profile-section {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .profile-image {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 4px solid rgba(255, 255, 255, 0.3);
+      margin: 0 auto 20px;
+      object-fit: cover;
+      background: url("https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face")
+        center/cover;
+    }
+
+    .name-thai {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .name-chinese {
+      font-size: 16px;
+      opacity: 0.9;
+      margin-bottom: 5px;
+    }
+
+    .role {
+      font-size: 14px;
+      opacity: 0.8;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+      padding-bottom: 20px;
+    }
+
+    .contact-info {
+      margin: 25px 0;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 12px;
+      font-size: 12px;
+    }
+
+    .contact-icon {
+      width: 16px;
+      height: 16px;
+      margin-right: 10px;
+      opacity: 0.8;
+    }
+
+    .section-title {
+      color: #ffd700;
+      font-size: 16px;
+      font-weight: bold;
+      margin: 25px 0 15px 0;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .skill-item,
+    .language-item {
+      margin-bottom: 10px;
+      font-size: 13px;
+    }
+
+    .skill-bars {
+      margin-top: 5px;
+    }
+
+    .skill-bar {
+      height: 4px;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 2px;
+      margin-top: 5px;
+      overflow: hidden;
+    }
+
+    .skill-progress {
+      height: 100%;
+      background: #ffd700;
+      border-radius: 2px;
+    }
+
+    /* Main content */
+    .main-content {
+      flex: 1;
+      padding: 30px 35px;
+    }
+
+    .main-section {
+      margin-bottom: 30px;
+    }
+
+    .main-section-title {
+      color: #2c5282;
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #ffd700;
+      padding-bottom: 5px;
+    }
+
+    .experience-item,
+    .education-item {
+      margin-bottom: 20px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .experience-item:last-child,
+    .education-item:last-child {
+      border-bottom: none;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 8px;
+    }
+
+    .item-title {
+      font-weight: bold;
+      color: #2c5282;
+      font-size: 16px;
+    }
+
+    .item-date {
+      background: #ffd700;
+      color: #2c5282;
+      padding: 3px 8px;
+      border-radius: 12px;
+      font-size: 11px;
+      font-weight: bold;
+    }
+
+    .item-company {
+      color: #666;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .item-description {
+      font-size: 13px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .achievements {
+      list-style: none;
+      margin-top: 10px;
+    }
+
+    .achievements li {
+      position: relative;
+      padding-left: 15px;
+      margin-bottom: 5px;
+      font-size: 13px;
+    }
+
+    .achievements li:before {
+      content: "▸";
+      position: absolute;
+      left: 0;
+      color: #ffd700;
+      font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+      .resume-container {
+        flex-direction: column;
+        margin: 10px;
+      }
+
+      .sidebar {
+        width: 100%;
+      }
+
+      .main-content {
+        padding: 20px;
+      }
+    }
+  </style>
+  <body class="bg-body">
+    <header>
+      <a href="#" class="logo">Curriculum Vitae</a>
+      <nav>
+        <a href="index.html" class="ative">Home</a>
+        <a href="skill.html">Skills </a>
+
+        <a href="experience.html">Experience</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+    <div class="container">
+      <img
+        src="teach.jpeg"
+        alt="Team collaboration"
+        class="hero-image" />
+
+      <h1 class="title">FULL CV</h1>
+      <p class="author">By CHANCE</p>
+
+      <div class="resume-container">
+        <div class="main-content">
+          <div class="main-section">
+
+            <div class="main-section-title"
+              style="font-family: phetsarath ot; font-size: 40px;">
+              ປະສົບການເຮັດວຽກທີ່ເຄີຍຜ່ານມາ
+            </div>
+
+            <div class="experience-item">
+              <div class="item-header">
+                <div class="item-title"
+                  style="font-family: phetsarath ot; font-size: 20px;">
+                  • ເປັນຜູ້ຊ່ວຍອາຈານຕ່າງປະເທດສອນພາສາຈີນ
+                </div>
+                <div>
+
+                  <img
+                    src="help.png"
+                    alt="Team collaboration"
+                    class="hero-image" />
+                </div>
+                <div class="item-date">2024</div>
+              </div>
+
+            </div>
+            <div class="experience-item">
+              <div class="item-header">
+                <div class="item-title"
+                  style="font-family: phetsarath ot; font-size: 20px;">
+                  • ເປັນອາຈານສອນພາສາຈີນລະດັບ HSK1 - HSK4
+                </div>
+                <div>
+
+                  <img
+                    src="a.png"
+                    alt="Team collaboration"
+                    class="hero-image" />
+                </div>
+
+                <div class="item-date">2024-2025</div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </body>
+    </html>
